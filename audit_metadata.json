@@ -1,0 +1,1061 @@
+{
+  "source_repo": "openwrt/openwrt",
+  "source_url": "https://github.com/openwrt/openwrt",
+  "audit_date": "2026-12-23T08:28:24.955201",
+  "scanner_version": "1.3.0",
+  "findings_count": 131,
+  "severity_breakdown": {
+    "HIGH": 96,
+    "CRITICAL": 35
+  },
+  "findings": [
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/qualcommax/files/drivers/net/ethernet/qualcomm/qca_ppe_acl.c",
+      "line": 874
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/qualcommax/files/drivers/net/ethernet/qualcomm/qca_ppe_acl.c",
+      "line": 1288
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig_leds.c",
+      "line": 153
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig_leds.c",
+      "line": 174
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig_leds.c",
+      "line": 318
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig_leds.c",
+      "line": 335
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig_leds.c",
+      "line": 531
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig_leds.c",
+      "line": 544
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "scripts/sercomm-payload.py",
+      "line": 11
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "scripts/sercomm-payload.py",
+      "line": 19
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "scripts/sercomm-payload.py",
+      "line": 28
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/psb6970.c",
+      "line": 325
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/psb6970.c",
+      "line": 348
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/psb6970.c",
+      "line": 354
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/psb6970.c",
+      "line": 394
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "package/kernel/lantiq/ltq-ptm/src/ifxmips_ptm_ppe_common.h",
+      "line": 310
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "package/kernel/lantiq/ltq-ptm/src/ifxmips_ptm_ppe_common.h",
+      "line": 310
+    },
+    {
+      "id": "PY-CRED-001",
+      "name": "Hardcoded credentials",
+      "severity": "HIGH",
+      "cwe": "CWE-798",
+      "file": "scripts/flashing/jungo-image.py",
+      "line": 44
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/ath79/files/drivers/mtd/parsers/parser_cybertan.c",
+      "line": 143
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "scripts/config/lxdialog/inputbox.c",
+      "line": 43
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "scripts/config/confdata.c",
+      "line": 139
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "scripts/config/confdata.c",
+      "line": 671
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "scripts/config/confdata.c",
+      "line": 682
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "scripts/config/confdata.c",
+      "line": 686
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "scripts/config/confdata.c",
+      "line": 193
+    },
+    {
+      "id": "C-INT-001",
+      "name": "Integer overflow in size calculation",
+      "severity": "HIGH",
+      "cwe": "CWE-190",
+      "file": "scripts/config/confdata.c",
+      "line": 297
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "scripts/config/confdata.c",
+      "line": 536
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "scripts/config/confdata.c",
+      "line": 718
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "scripts/config/confdata.c",
+      "line": 775
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "scripts/config/confdata.c",
+      "line": 833
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "scripts/config/confdata.c",
+      "line": 834
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "scripts/config/confdata.c",
+      "line": 274
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "scripts/config/confdata.c",
+      "line": 297
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "scripts/config/confdata.c",
+      "line": 668
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "scripts/config/confdata.c",
+      "line": 822
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "target/linux/qualcommax/files/drivers/net/ethernet/qualcomm/qca_ppe_scheduler.c",
+      "line": 1315
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "package/kernel/trelay/src/trelay.c",
+      "line": 187
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/kernel/trelay/src/trelay.c",
+      "line": 80
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/kernel/trelay/src/trelay.c",
+      "line": 202
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "target/linux/realtek/files-6.18/drivers/clk/realtek/clk-rtl83xx.c",
+      "line": 775
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "target/linux/realtek/files-6.18/drivers/clk/realtek/clk-rtl83xx.c",
+      "line": 777
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "target/linux/realtek/files-6.18/drivers/clk/realtek/clk-rtl83xx.c",
+      "line": 795
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/realtek/files-6.18/drivers/clk/realtek/clk-rtl83xx.c",
+      "line": 817
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/libbridge_init.c",
+      "line": 82
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/libbridge_init.c",
+      "line": 122
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "scripts/config/nconf.c",
+      "line": 555
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "scripts/config/nconf.c",
+      "line": 589
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "scripts/config/nconf.c",
+      "line": 806
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 318
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 335
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 338
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 794
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 812
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 574
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 680
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 685
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 694
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 793
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 817
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 833
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 842
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 490
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 674
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 716
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "target/linux/generic/files/drivers/platform/mikrotik/rb_hardconfig.c",
+      "line": 772
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "target/linux/lantiq/files/arch/mips/pci/ifxmips_pcie.c",
+      "line": 81
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/utils/jboot-tools/src/jboot_config_read.c",
+      "line": 276
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/utils/jboot-tools/src/jboot_config_read.c",
+      "line": 423
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "package/utils/jboot-tools/src/jboot_config_read.c",
+      "line": 262
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "scripts/sercomm-partition-tag.py",
+      "line": 24
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "scripts/sercomm-partition-tag.py",
+      "line": 28
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_math.c",
+      "line": 99
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_math.c",
+      "line": 118
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_math.c",
+      "line": 137
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_math.c",
+      "line": 146
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_math.c",
+      "line": 155
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_math.c",
+      "line": 168
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_math.c",
+      "line": 169
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_math.c",
+      "line": 176
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "scripts/mkhash.c",
+      "line": 695
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig.c",
+      "line": 1177
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig.c",
+      "line": 901
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig.c",
+      "line": 1093
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig.c",
+      "line": 1143
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "target/linux/generic/files/drivers/net/phy/swconfig.c",
+      "line": 1146
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/bn_lib.c",
+      "line": 205
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/bn_lib.c",
+      "line": 215
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "package/network/services/ead/src/tinysrp/bn_lib.c",
+      "line": 259
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "target/linux/generic/files/drivers/mtd/mtdsplit/mtdsplit_lzma.c",
+      "line": 66
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "package/network/ipv6/464xlat/src/464xlatcfg.c",
+      "line": 74
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "package/network/ipv6/464xlat/src/464xlatcfg.c",
+      "line": 41
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 350
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 496
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 3612
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 496
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 3612
+    },
+    {
+      "id": "C-FMT-001",
+      "name": "Format string vulnerability",
+      "severity": "CRITICAL",
+      "cwe": "CWE-134",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 3674
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 141
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 220
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 977
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1018
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1028
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1050
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1072
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1103
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1630
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1696
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1702
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1903
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1911
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 2232
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 2236
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 2519
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 2592
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 2735
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 2761
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 3720
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 3817
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 4206
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1575
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1691
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1749
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "package/network/services/hostapd/src/src/ap/ubus.c",
+      "line": 1898
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "target/linux/generic/files/drivers/mtd/nand/mtk_bmt_nmbm.c",
+      "line": 2276
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "package/network/services/ead/src/tinysrp/t_pw.c",
+      "line": 155
+    },
+    {
+      "id": "C-BOF-001",
+      "name": "Buffer overflow via unsafe string function",
+      "severity": "CRITICAL",
+      "cwe": "CWE-120",
+      "file": "package/network/services/ead/src/tinysrp/t_pw.c",
+      "line": 198
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/services/ead/src/tinysrp/t_pw.c",
+      "line": 132
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "scripts/cfe-partition-tag.py",
+      "line": 60
+    },
+    {
+      "id": "PY-PATH-001",
+      "name": "Path traversal via unsanitized input",
+      "severity": "HIGH",
+      "cwe": "CWE-22",
+      "file": "scripts/cfe-partition-tag.py",
+      "line": 66
+    },
+    {
+      "id": "C-UAF-001",
+      "name": "Use-after-free pattern",
+      "severity": "HIGH",
+      "cwe": "CWE-416",
+      "file": "package/network/config/swconfig/src/uci.c",
+      "line": 240
+    },
+    {
+      "id": "C-NULLDEREF-001",
+      "name": "Missing NULL check after allocation",
+      "severity": "HIGH",
+      "cwe": "CWE-476",
+      "file": "package/network/config/swconfig/src/uci.c",
+      "line": 96
+    }
+  ]
+}
